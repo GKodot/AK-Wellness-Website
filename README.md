@@ -1,4 +1,4 @@
-https://github.com/GKodot/AK-Wellness-Website.git
+
 # Personal Trainer Website
 
 A responsive website built for a personal trainer to showcase services, engage potential clients, and provide easy contact options.  
