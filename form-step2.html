@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="viewport" content="width=1030, maximum-scale=1.0" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=GFS+Neohellenic:ital,wght@0,400;0,700;1,400;1,700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <title>The Project - AK Wellness</title>
+    <script
+      type="text/javascript"
+      src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"
+    ></script>
+    <script type="text/javascript">
+      emailjs.init("Z3ddTvB8rRkICftXg"); // το Public Key σου
+    </script>
+    <script src="./script.js"></script>
+  </head>
+  <body>
+    <header>
+      <a class="logo" href="index.html">
+        <img
+          class="logo-photo"
+          src="img/logo_ak.png"
+          alt="Logo of the AK Wellness"
+          height="170"
+          width="170"
+        />
+      </a>
+      <nav class="nav__links">
+        <ul class="ul_class">
+          <li><a href="index.html">Αρχικη</a></li>
+          <li><a href="project.html">The Project</a></li>
+          <li><a href="services.html">Υπηρεσιες</a></li>
+          <!-- <li><a href="contact.html">Επικοινωνία</a></li> -->
+        </ul>
+      </nav>
+      <a class="cta" href="contact.html"><button>Επικοινωνία</button></a>
+    </header>
+
+    <div class="form-container">
+      <h1>Επιλογή Προγράμματος</h1>
+      <p class="form-intro">
+        Διαλέξτε τον στόχο που σας ενδιαφέρει, ώστε να δημιουργήσουμε το
+        κατάλληλο πρόγραμμα για εσάς.
+      </p>
+
+      <form
+        action="thankyou.html"
+        method="post"
+        class="form-box-2"
+        id="form-step2"
+      >
+        <!-- Checkbox επιλογές -->
+        <label>
+          <input type="checkbox" name="goal" value="myiki-antoxi" />
+          Μυϊκή Αντοχή
+        </label>
+
+        <label>
+          <input type="checkbox" name="goal" value="myiki-endynamosi" />
+          Μυϊκή Ενδυνάμωση
+        </label>
+
+        <label>
+          <input type="checkbox" name="goal" value="myiki-maza" />
+          Ανάπτυξη Μυϊκής Μάζας
+        </label>
+
+        <label>
+          <input type="checkbox" name="goal" value="apokatastasi" />
+          Αποκατάσταση Τραυματισμού
+        </label>
+
+        <label>
+          <input type="checkbox" name="goal" value="fysiki-katastasi" />
+          Βελτίωση Φυσικής Κατάστασης
+        </label>
+
+        <!-- Submit -->
+        <button type="submit">Ολοκλήρωση ➝</button>
+      </form>
+    </div>
+
+    <footer>Copyright &copy; 2025 by AK Wellness</footer>
+  </body>
+</html>

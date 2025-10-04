@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="el">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="viewport" content="width=1030, maximum-scale=1.0" />
+    <title>Wellness & Recovery Programs</title>
+    <link rel="stylesheet" href="style.css" />
+    <style>
+      /* Premium Wellness Look */
+      .program-section.wellness {
+        padding: 60px 20px;
+        text-align: center;
+      }
+
+      .flex-section {
+        display: flex;
+        justify-content: space-between;
+      }
+
+      .program-section.wellness h2 {
+        font-size: 32px;
+        margin-bottom: 40px;
+        font-weight: 600;
+        color: #1c1c1c;
+        letter-spacing: 1px;
+      }
+
+      .program-card.premium {
+        background: #ffffff;
+        border: 1px solid #e6e6e6;
+        border-radius: 20px;
+        padding: 30px;
+        margin: 20px auto;
+        max-width: 600px;
+        box-shadow: 0 6px 24px rgba(0, 0, 0, 0.08);
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+      }
+
+      .program-card.premium:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 8px 28px rgba(0, 0, 0, 0.12);
+      }
+
+      .program-card.premium img {
+        width: 80px;
+        margin-bottom: 20px;
+        opacity: 0.9;
+      }
+
+      .program-card.premium h3 {
+        font-size: 24px;
+        margin-bottom: 15px;
+        color: #2a2a2a;
+        font-weight: 500;
+      }
+
+      .program-card.premium ul {
+        list-style: none;
+        padding: 0;
+        margin: 20px 0;
+        font-size: 16px;
+      }
+
+      .program-card.premium li {
+        margin: 8px 0;
+        color: #444;
+      }
+
+      .program-card.premium strong {
+        color: #b8860b; /* premium gold accent */
+      }
+
+      .program-card.premium p {
+        font-size: 15px;
+        line-height: 1.6;
+        color: #555;
+        margin-top: 10px;
+      }
+
+      .premium-btn {
+        display: inline-block;
+        padding: 12px 28px;
+        border-radius: 30px;
+        background: linear-gradient(135deg, #1c1c1c, #444);
+        color: white;
+        text-decoration: none;
+        font-size: 16px;
+        transition: background 0.3s ease;
+        margin-top: 30px;
+      }
+
+      .premium-btn:hover {
+        background: linear-gradient(135deg, #444, #1c1c1c);
+      }
+    </style>
+  </head>
+  <body>
+    <header class="header-serv">
+      <a class="logo" href="index.html">
+        <img
+          class="logo-photo"
+          src="img/logo_ak.png"
+          alt="Logo of AK Wellness"
+          height="100"
+        />
+      </a>
+    </header>
+
+    <section class="program-section wellness">
+      <h2>Προγράμματα Ευεξίας & Αποκατάστασης</h2>
+      <div class="flex-section">
+        <div class="program-card premium">
+          <img src="img/wellness-mobility.jpg" alt="Mobility" />
+          <h3>Mobility Program</h3>
+          <ul>
+            <li>Αρχάριοι – 2 εβδομάδες : <strong>30€</strong></li>
+            <li>Προχωρημένοι – 4 εβδομάδες : <strong>50€</strong></li>
+          </ul>
+          <p>
+            Στόχος: Ευλυγισία, καλύτερη στάση σώματος και αύξηση κινητικότητας
+            με premium καθοδήγηση.
+          </p>
+        </div>
+
+        <div class="program-card premium">
+          <img src="img/wellness-stretching.png" alt="Stretching" />
+          <h3>Stretching & Recovery</h3>
+          <ul>
+            <li>Αρχάριοι – 2 εβδομάδες : <strong>30€</strong></li>
+            <li>Αρχάριοι – 1 μήνα : <strong>50€</strong></li>
+            <li>Προχωρημένοι – 3 εβδομάδες : <strong>30€</strong></li>
+            <li>Προχωρημένοι – 1 μήνα : <strong>50€</strong></li>
+          </ul>
+          <p>
+            Στόχος: Βελτίωση κινητικότητας, αποκατάσταση τραυματισμών και ευεξία
+            με εξατομικευμένο πρόγραμμα.
+          </p>
+        </div>
+      </div>
+
+      <a class="btn premium-btn" href="services.html"
+        >⬅ Επιστροφή στις Υπηρεσίες</a
+      >
+    </section>
+
+    <footer>Copyright &copy; 2025 by AK Wellness in Athens, Greece.</footer>
+  </body>
+</html>
